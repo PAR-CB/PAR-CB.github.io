@@ -1,0 +1,5 @@
+remote-theme: pages-themes/cayman@v0.2.0
+title: PARCB
+description: Estas son las distintas páginas de PARCB.
+plugins:
+- jekyll-remote-theme
